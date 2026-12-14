@@ -1,0 +1,7 @@
+(library (moi-icons catalog)
+  (export names path)
+  (import (chezscheme))
+  (define names '(add back calendar check close edit expand filled film folder forward heart home menu music next one pause play playlist previous queue repeat save search shrink shuffle silent sound star tracks trash))
+  (define (path name)
+    (unless (memq name names) (error 'path "unknown icon" name))
+    (string-append "packages/moi-icons/" (symbol->string name) ".svg")))
