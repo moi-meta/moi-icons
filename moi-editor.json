@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "libraries": {
+    "moi-icons/catalog": {
+      "names": {
+        "summary": "Inspect the bundled icon catalog.",
+        "returns": "A list of icon symbols.",
+        "example": "(memq 'heart @)"
+      },
+      "path": {
+        "summary": "Resolve a known icon symbol to its packaged SVG asset. Unknown names raise an error.",
+        "returns": "An asset path string.",
+        "example": "(@ 'heart)"
+      }
+    },
+    "moi-icons": {
+      "draw": {
+        "summary": "Draw an icon centered at x and y with a positive logical size and a tint color.",
+        "returns": "Draws into the current canvas.",
+        "example": "(@ 'play 32 32 24 #xffffff)"
+      },
+      "pulse": {
+        "summary": "Draw a centered icon with a size pulse. Animate progress from 0 to 1.",
+        "returns": "Draws into the current canvas.",
+        "example": "(@ 'heart 32 32 24 #xff7766 progress)"
+      }
+    }
+  }
+}
