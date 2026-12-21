@@ -1,10 +1,10 @@
 # moi-icons
 
+Use [moi-icons 0.3.0](https://github.com/moi-meta/moi-icons/tree/v0.3.0) with [moi 0.85](https://github.com/moi-meta/moi/blob/v0.85.0/docs/sdk-upgrades.md). The catalog also admits 1.0.0-rc.1, 1.0.0-rc.2 and stable 1.0.x. For an older SDK, keep [0.2.1](https://github.com/moi-meta/moi-icons/tree/v0.2.1) and its original pins.
+
 Tint and animate pixel-aligned vector icons for navigation, actions and playback.
 
 This Scheme package uses public moi libraries. It adds no native plugin or permissions.
-
-**[0.2.1](https://github.com/moi-meta/moi-icons/releases/tag/v0.2.1)** · [moi SDK](https://github.com/moi-meta/moi#installation) 0.71.0 or later in the 0.x series
 
 **Targets** Windows x64, Linux x64, macOS ARM64 and x64, Android ARM64 and x86-64
 
@@ -15,7 +15,7 @@ The [editor metadata](moi-editor.json) ships with this version. Run `moi deps .`
 Run from the directory containing `moi.json`.
 
 ```sh
-moi add moi-icons@0.2.1
+moi add moi-icons@0.3.0
 ```
 
 ```scheme
