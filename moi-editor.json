@@ -1,28 +1,86 @@
 {
-  "schema": 1,
+  "schema": 2,
   "libraries": {
     "moi-icons/catalog": {
       "names": {
         "summary": "Inspect the bundled icon catalog.",
         "returns": "A list of icon symbols.",
-        "example": "(memq 'heart @)"
+        "example": "(memq 'heart @)",
+        "since": "0.1.0"
       },
       "path": {
         "summary": "Resolve a known icon symbol to its packaged SVG asset. Unknown names raise an error.",
         "returns": "An asset path string.",
-        "example": "(@ 'heart)"
+        "example": "(@ 'heart)",
+        "parameters": {
+          "name": {
+            "type": "symbol",
+            "description": "An identifier from names."
+          }
+        },
+        "since": "0.1.0"
       }
     },
     "moi-icons": {
       "draw": {
         "summary": "Draw an icon centered at x and y with a positive logical size and a tint color.",
         "returns": "Draws into the current canvas.",
-        "example": "(@ 'play 32 32 24 #xffffff)"
+        "example": "(@ 'play 32 32 24 #xffffff)",
+        "parameters": {
+          "name": {
+            "type": "symbol",
+            "description": "An identifier from names."
+          },
+          "x": {
+            "type": "real",
+            "description": "Horizontal center in logical pixels."
+          },
+          "y": {
+            "type": "real",
+            "description": "Vertical center in logical pixels."
+          },
+          "size": {
+            "type": "positive real",
+            "description": "Logical side length."
+          },
+          "tint": {
+            "type": "color",
+            "description": "Icon tint."
+          }
+        },
+        "since": "0.1.0"
       },
       "pulse": {
         "summary": "Draw a centered icon with a size pulse. Animate progress from 0 to 1.",
         "returns": "Draws into the current canvas.",
-        "example": "(@ 'heart 32 32 24 #xff7766 progress)"
+        "example": "(@ 'heart 32 32 24 #xff7766 progress)",
+        "parameters": {
+          "name": {
+            "type": "symbol",
+            "description": "An identifier from names."
+          },
+          "x": {
+            "type": "real",
+            "description": "Horizontal center in logical pixels."
+          },
+          "y": {
+            "type": "real",
+            "description": "Vertical center in logical pixels."
+          },
+          "size": {
+            "type": "positive real",
+            "description": "Logical side length."
+          },
+          "tint": {
+            "type": "color",
+            "description": "Icon tint."
+          },
+          "progress": {
+            "type": "real",
+            "description": "Animation fraction between zero and one."
+          }
+        },
+        "since": "0.1.0"
       }
     }
   }
