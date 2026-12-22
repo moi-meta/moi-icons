@@ -1,6 +1,6 @@
 # moi-icons
 
-**0.4.0** for moi 1.1 · [API reference](https://moi-meta.github.io/moi/v1.1.0/#moi-icons@0.4.0) · [Registry](https://moi-meta.github.io/moi-registry/?package=moi-icons@0.4.0) · [For moi 1.0.x](https://github.com/moi-meta/moi-icons/tree/v0.3.0)
+**0.5.0** for moi 2.0.0-beta.1 · [API reference](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-icons@0.5.0) · [Registry](https://moi-meta.github.io/moi-registry/?package=moi-icons@0.5.0) · [For moi 1.1](https://github.com/moi-meta/moi-icons/tree/v0.4.0)
 
 Tint and animate pixel-aligned vector icons for navigation, actions and playback.
 
@@ -15,7 +15,7 @@ The [editor metadata](moi-editor.json) ships with this version. Run `moi deps .`
 Run from the directory containing `moi.json`.
 
 ```sh
-moi add moi-icons@0.4.0
+moi add moi-icons@0.5.0
 ```
 
 ```scheme
@@ -35,7 +35,7 @@ See [Sona](https://github.com/moi-meta/moi/tree/main/examples/sona) for a workin
 
 ## Development
 
-For the host checks, use [moi 0.61.0 or later](https://github.com/moi-meta/moi/blob/main/docs/testing.md#testing-an-app). Run `scheme --libdirs "src;../moi/scheme" --script tests/check.ss` from this repository beside a moi checkout. On Unix use a colon between directories. Build a deterministic archive with `moi publish . --output out`. The [MIT license](LICENSE) covers this package.
+For the host checks, use [moi 2.0.0-beta.1](https://github.com/moi-meta/moi/blob/v2.0.0-beta.1/docs/testing.md#testing-an-app). Run `scheme --libdirs "src;../moi/scheme" --script tests/check.ss` from this repository beside a moi checkout. On Unix use a colon between directories. Build a deterministic archive with `moi publish . --output out`. The [MIT license](LICENSE) covers this package.
 
 ## Public API
 
@@ -47,10 +47,10 @@ Select a call for its parameters, return value, examples and source. For local h
 
 | Call | Purpose |
 | --- | --- |
-| [`(icons/draw name x y size tint)`](https://moi-meta.github.io/moi/v1.1.0/#moi-icons@0.4.0/draw) | Draw an icon centered at x and y with a positive logical size and a tint color. |
-| [`icons/names`](https://moi-meta.github.io/moi/v1.1.0/#moi-icons@0.4.0/names) | Inspect the bundled icon catalog. |
-| [`(icons/path name)`](https://moi-meta.github.io/moi/v1.1.0/#moi-icons@0.4.0/path) | Resolve a known icon symbol to its packaged SVG asset. Unknown names raise an error. |
-| [`(icons/pulse name x y size tint progress)`](https://moi-meta.github.io/moi/v1.1.0/#moi-icons@0.4.0/pulse) | Draw a centered icon with a size pulse. Animate progress from 0 to 1. |
+| [`(icons/draw name x y size tint)`](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-icons@0.5.0/draw) | Draw an icon centered at x and y with a positive logical size and a tint color. |
+| [`icons/names`](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-icons@0.5.0/names) | Inspect the bundled icon catalog. |
+| [`(icons/path name)`](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-icons@0.5.0/path) | Resolve a known icon symbol to its packaged SVG asset. Unknown names raise an error. |
+| [`(icons/pulse name x y size tint progress)`](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-icons@0.5.0/pulse) | Draw a centered icon with a size pulse. Animate progress from 0 to 1. |
 
 ### `moi-icons/catalog`
 
@@ -58,5 +58,5 @@ Select a call for its parameters, return value, examples and source. For local h
 
 | Call | Purpose |
 | --- | --- |
-| [`catalog/names`](https://moi-meta.github.io/moi/v1.1.0/#moi-icons@0.4.0/catalog/names) | Inspect the bundled icon catalog. |
-| [`(catalog/path name)`](https://moi-meta.github.io/moi/v1.1.0/#moi-icons@0.4.0/catalog/path) | Resolve a known icon symbol to its packaged SVG asset. Unknown names raise an error. |
+| [`catalog/names`](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-icons@0.5.0/catalog/names) | Inspect the bundled icon catalog. |
+| [`(catalog/path name)`](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-icons@0.5.0/catalog/path) | Resolve a known icon symbol to its packaged SVG asset. Unknown names raise an error. |
